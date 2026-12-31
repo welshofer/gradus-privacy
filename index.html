@@ -31,13 +31,26 @@
       <p class="intro">Your words. Your devices.</p>
       <p>Scaffold gives your writing structure while keeping you in control of it. Scaffold was previously named Gradus; existing writing and privacy choices are preserved.</p>
     </header>
+    <section aria-labelledby="age">
+      <h2 id="age">Age and access</h2>
+      <p>Scaffold is for adults 18 and older. Before opening your library, Scaffold asks Apple for an age range. Access requires a range that starts at 18 or older. If you decline or the range cannot confirm this, your library stays closed. Scaffold never asks for your birth date. It uses the result only on this device to decide access for the current session. No age information goes into your library, backups, iCloud sync or Gemini requests. You can review age sharing in your Apple Account settings.</p>
+    </section>
     <section aria-labelledby="writing">
       <h2 id="writing">Your writing stays with you</h2>
       <p>Scaffold stores your projects, answers, drafts, source notes, assignment documents and settings on your device. Your idea notes, pitch and dates for smaller pieces are saved with the project. In-class practice writing stays only in the app's settings on this device; Scaffold does not back it up or sync it. When you enable iCloud Sync in Settings, Scaffold also stores project revisions and documents in your private iCloud database to synchronize devices using the same Apple account. The app has no account, advertising, tracking or third-party analytics. The Scaffold developer does not receive your writing or a copy of your library.</p>
     </section>
     <section aria-labelledby="gemini">
       <h2 id="gemini">Optional Gemini essay review</h2>
-      <p>Essay review is optional and works only after you save your own Gemini API key in Settings. Each assignment can turn it off. When you choose Review Essay, Scaffold sends the essay title and body directly to Google using your key. Google processes the text and bills the project associated with the key. Scaffold requests an unstored interaction; Google may retain prompts and responses for abuse monitoring under <a href="https://ai.google.dev/gemini-api/terms">its terms</a>. Your key is saved only in this device's Keychain, and you can remove it in Settings. The review returns brief questions about passages in your writing. It never changes your essay; you decide what to edit. Review hints on your writing are temporary. Each finished review is also saved with its project as an AI use record: the date, the text that was sent and the questions that came back. The record is included in your backups and, if you turn on iCloud Sync, in your private iCloud database. It stays there unless you share it.</p>
+      <p>Essay review is optional. To use it, save your own Gemini API key in Settings. You can turn review off for any assignment. Each time you choose Review Essay, you can close the prompt without sending anything. Only Send to Google shares that draft’s title and body with Google Gemini for grammar suggestions. Your API key identifies the project for billing. Retries can send the same text again and incur additional charges. Remove the key from this device’s Keychain in Settings to disable future reviews.</p>
+    </section>
+    <section aria-labelledby="google">
+      <h2 id="google">How Google handles requests</h2>
+      <p>Scaffold requests an unstored interaction. Google says it retains requests and responses for 55 days for safety checks and legal obligations. With unpaid services, Google may use submissions to improve its products and human reviewers may read them. Do not send personal, confidential or sensitive material. Use a paid API project in the EEA, Switzerland and the UK. Removing your key or deleting a project does not erase copies Google already received.</p>
+      <p><a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> · <a href="https://aistudio.google.com/docs/usage-policies">How Google handles Gemini API requests</a></p>
+    </section>
+    <section aria-labelledby="record">
+      <h2 id="record">Your AI use record</h2>
+      <p>Scaffold saves the date, submitted text and questions from each completed review in the project’s AI use record. Local backups include this record. If you enable iCloud Sync, your private iCloud database includes it too. The review never changes your essay.</p>
     </section>
     <section aria-labelledby="backups">
       <h2 id="backups">Backups and files you choose to share</h2>
@@ -65,7 +78,7 @@
       <p>For support or privacy questions, email <a href="mailto:xsf@speedpost.net?subject=Scaffold%20Support">xsf@speedpost.net</a>. Include your device, app version and a description of the issue. Share writing or assignment documents only if you choose to. During the beta, you can also use Send Beta Feedback in TestFlight. General bug reports can go to the <a href="https://github.com/welshofer/gradus-privacy/issues">public issue tracker</a>. Do not post your writing, assignment documents or personal information there.</p>
     </section>
     <footer>
-      <p>Updated December 26, 2026.</p>
+      <p>Updated December 30, 2026.</p>
       <p>Scaffold · No AI-generated writing.</p>
     </footer>
   </main>
